@@ -78,8 +78,10 @@ ldstore
 altair
 bash_kernel
 bitarray
+catboost
 cython
 cyvcf2
+dask
 dill
 feather-format
 imageio
@@ -118,6 +120,7 @@ pillow
 ptpython
 pyarrow
 pybigwig
+pysam
 pytest
 pytest-cov
 pytest-xdist
