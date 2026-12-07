@@ -78,9 +78,11 @@ ldstore
 altair
 bash_kernel
 bitarray
+bpnet-lite
 cython
 cyvcf2
 dill
+enformer-pytorch
 feather-format
 imageio
 ipykernel
@@ -115,9 +117,12 @@ openpyxl
 pandas
 pgenlib
 pillow
+pyfaidx
 ptpython
 pyarrow
 pybigwig
+pyranges
+pysam
 pytest
 pytest-cov
 pytest-xdist
@@ -185,6 +190,7 @@ r-devtools
 r-flashpcar
 r-genio
 r-ggnewscale
+r-gpareto
 r-gplots
 r-gtools
 r-gwasrapidd
@@ -210,6 +216,7 @@ r-quantreg
 r-rgl
 r-rmtstat
 r-seurat
+r-spacefillr
 r-testthat
 r-tidyverse
 r-torino
