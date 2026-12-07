@@ -221,4 +221,5 @@ r-testthat
 r-tidyverse
 r-torino
 r-watershedr
+r-yardstick
 r-xgboost
